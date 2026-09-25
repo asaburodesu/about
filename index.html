@@ -3,165 +3,405 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>あさぶろ</title>
-    <meta name="description" content="あさぶろ（asaburodesu）のプロフィール。音ゲーと全国行脚、その記録や店舗マップ、同人サークル「Prime!」での制作活動。">
-    <meta property="og:title" content="あさぶろ">
-    <meta property="og:description" content="音ゲーで全国を巡り、旅のことをnoteや同人誌に書いています。行脚用の店舗マップと、同人サークル「Prime!」での制作活動も。">
+    <title>あさぶろ（@asaburodesu）</title>
+    <meta name="description" content="あさぶろのサイトです。音ゲー設置店舗マップの制作・運営、同人サークル「Prime!」での本とシステムづくり、47都道府県を回る全国行脚の記録をまとめています。">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://about.asaburo.net/">
+    <meta property="og:title" content="あさぶろ（@asaburodesu）">
+    <meta property="og:description" content="音ゲーの設置店舗マップをつくり、同人サークル「Prime!」で本やシステムをつくり、行脚が始まれば47都道府県のゲーセンへ。">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/chunithm.png">
+    <meta property="og:url" content="https://about.asaburo.net/">
+    <meta property="og:image" content="https://about.asaburo.net/assets/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@asaburodesu">
     <link rel="icon" type="image/jpeg" href="assets/avatar.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">本文へスキップ</a>
 
-    <header class="site-header wrap">
-      <a class="brand" href="#profile-title" aria-label="あさぶろ トップへ">asaburodesu<span aria-hidden="true">.</span></a>
-      <nav class="site-nav" aria-label="ページ内メニュー">
-        <a href="#games-title">音ゲーと行脚</a>
-        <a href="#maps-title">店舗マップ</a>
-        <a href="#circle-title">サークル活動</a>
+    <header class="topbar wrap" id="top">
+      <a class="wordmark" href="#top">
+        <img src="assets/avatar.jpg" width="40" height="40" alt="">
+        <span>asaburodesu</span>
+      </a>
+      <nav class="social" aria-label="外部のプロフィール">
+        <a href="https://x.com/asaburodesu">X</a>
+        <a href="https://note.com/asaburodesu">note</a>
+        <a href="https://github.com/asaburodesu">GitHub</a>
       </nav>
     </header>
 
-    <main id="main" class="wrap">
-      <section class="intro" aria-labelledby="profile-title">
-        <div class="intro__body">
-          <div class="intro__identity">
-            <img class="profile-icon" src="assets/avatar.jpg" width="80" height="80" alt="あさぶろのアイコン">
-            <div>
-              <p class="handle">@asaburodesu</p>
-              <h1 id="profile-title">あさぶろ<span>です。</span></h1>
-            </div>
-          </div>
-          <div class="intro__text">
-            <p>アキバで音ゲーをしたり、全国のゲーセンを巡ったりしています。</p>
-            <p>行脚用の店舗マップを作って、旅のことはnoteや同人誌に書いています。同人サークル「Prime!」では取材・制作・システムを担当しています。</p>
-          </div>
-          <nav class="social-links" aria-label="SNS・プロフィール">
-            <a href="https://x.com/asaburodesu">X</a>
-            <a href="https://note.com/asaburodesu">note</a>
-            <a href="https://github.com/asaburodesu">GitHub</a>
-          </nav>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <h1 class="station-name" id="hero-title">
+            <span class="kana">あさぶろ</span>
+            <span class="romaji" lang="en">asaburo</span>
+          </h1>
+          <p class="hero-lead">音ゲーの設置店舗を探せるWebマップを作って運営しながら、同人サークル「Prime!」で本や頒布用のシステムを作っています。ふだんはCHUNITHM・オンゲキ・maimaiを遊び、行脚が始まれば47都道府県のゲーセンへ。</p>
         </div>
-        <figure class="intro__photo">
-          <img src="assets/journey-arcade.jpg" width="1200" height="900" alt="行脚中に訪れたアピナ長岡店に並ぶCHUNITHMの筐体" fetchpriority="high">
-          <figcaption><time datetime="2024-12-14">2024.12.14</time>　新潟 / アピナ長岡</figcaption>
+
+        <figure class="hero-photo">
+          <img src="assets/angya-kitayamagata.jpg" width="1600" height="1200" alt="雪が降る夜のGiGO北山形。明かりのついた店の前に雪が積もっている" fetchpriority="high">
+          <figcaption><time datetime="2024-12-13">2024年12月13日</time>、雪の夜のGiGO北山形（山形県）。<a href="#angya">行脚3周目</a>の9店舗目です。</figcaption>
         </figure>
+
+        <nav class="route" aria-label="あさぶろの活動">
+          <ol class="route-list">
+            <li class="stop" style="--c: var(--line-map)">
+              <a href="#maps">
+                <span class="stop-name">店舗マップ</span>
+                <span class="stop-desc">音ゲー6機種とGiGOの店舗を探せる地図を7つ、毎朝更新しています</span>
+              </a>
+            </li>
+            <li class="stop" style="--c: var(--line-angya)">
+              <a href="#angya">
+                <span class="stop-name">全国行脚</span>
+                <span class="stop-desc">CHUNITHMの3周目は、47都道府県を10日間で回りました</span>
+              </a>
+            </li>
+            <li class="stop" style="--c: var(--line-prime)">
+              <a href="#prime">
+                <span class="stop-name">Prime!</span>
+                <span class="stop-desc">prime soleilとの同人サークル。紀行本、POSレジ、駅の応援広告</span>
+              </a>
+            </li>
+            <li class="stop" style="--c: var(--line-otoge)">
+              <a href="#otoge">
+                <span class="stop-name">音ゲー</span>
+                <span class="stop-desc">CHUNITHM・オンゲキ・maimai、最近はツアマスも。全国制覇は5機種</span>
+              </a>
+            </li>
+          </ol>
+        </nav>
       </section>
 
-      <section class="chapter" aria-labelledby="games-title">
-        <header class="chapter-heading">
-          <h2 id="games-title">音ゲーと行脚</h2>
-        </header>
-        <div class="chapter-body">
-          <p class="section-lead">CHUNITHM・オンゲキ・maimaiを中心に遊んでいます。チュウニズムでは、チーム「行脚が終わると行脚が始まる」に所属しています。</p>
+      <section class="line line--map" id="maps" aria-labelledby="maps-title">
+        <div class="wrap">
+          <header class="line-head">
+            <h2 class="line-title" id="maps-title">設置店舗マップ</h2>
+            <p class="line-lead"><a href="#angya">行脚</a>の行き先を探すために作り始めた地図です。音ゲー6機種とGiGOの店舗を、都道府県や現在地から探せます。7つの地図に載っている店舗は、のべ6,769件。どれも公式の店舗検索をもとに毎朝更新しています。</p>
+          </header>
 
-          <section class="topic" aria-labelledby="play-title">
-            <h3 id="play-title">プレイ記録</h3>
-            <dl class="play-stats">
+          <div class="maps-body">
+            <div class="map-index">
+              <p class="map-index-caption">
+                <span>地図と作成時期</span>
+                <span>掲載店舗数（2026年9月26日時点）</span>
+              </p>
+              <ol class="map-list">
+                <li>
+                  <a href="https://asaburodesu.github.io/chu_map/">
+                    <span class="mi-name">CHUNITHM<span class="mi-since">2023年10月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: .4254"></i></span>
+                    <span class="mi-count">1,080<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://asaburodesu.github.io/geki_map/">
+                    <span class="mi-name">オンゲキ<span class="mi-since">2023年12月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: .3285"></i></span>
+                    <span class="mi-count">834<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://asaburodesu.github.io/mai_map/">
+                    <span class="mi-name">maimai<span class="mi-since">2023年12月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: .3982"></i></span>
+                    <span class="mi-count">1,011<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://asaburodesu.github.io/imas_map/">
+                    <span class="mi-name">アイドルマスター ツアーズ<span class="mi-since">2025年5月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: .2233"></i></span>
+                    <span class="mi-count">567<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://asaburodesu.github.io/taiko_map/">
+                    <span class="mi-name">太鼓の達人<span class="mi-since">2026年2月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: 1"></i></span>
+                    <span class="mi-count">2,539<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://asaburodesu.github.io/gigo_map/">
+                    <span class="mi-name">GiGO<span class="mi-since">2026年2月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: .1406"></i></span>
+                    <span class="mi-count">357<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://asaburodesu.github.io/plrs_map/">
+                    <span class="mi-name">ポラリスコード<span class="mi-since">2026年2月</span></span>
+                    <span class="mi-bar" aria-hidden="true"><i style="--v: .1501"></i></span>
+                    <span class="mi-count">381<span class="visually-hidden">店舗</span></span>
+                  </a>
+                </li>
+              </ol>
+            </div>
+
+            <figure class="phones">
+              <img class="phone phone--a" src="assets/map-japan.jpg" width="600" height="1035" alt="設置店舗マップの全国表示。北海道から沖縄まで、店舗が赤い印で並んでいる" loading="lazy" decoding="async">
+              <img class="phone phone--b" src="assets/map-akihabara.jpg" width="600" height="1035" alt="設置店舗マップで秋葉原を拡大した画面。GiGOやタイトーステーションなどの店舗名が並ぶ" loading="lazy" decoding="async">
+              <figcaption>左は全国表示、右は秋葉原のあたりを拡大したところ。スマホのホーム画面に追加して、アプリのようにも使えます。</figcaption>
+            </figure>
+
+            <div class="map-notes">
               <div>
-                <dt>CHUNITHM</dt>
-                <dd><strong>16.75</strong><span>銀ポゼ Ⅴ</span></dd>
+                <h3>毎朝、自動で更新</h3>
+                <p>各メーカーの公式の店舗検索から店舗情報を取り込み、GitHub Actionsで毎朝地図を作り直しています。</p>
               </div>
               <div>
+                <h3>いろいろな探し方</h3>
+                <p>都道府県ごとの一覧や、現在地のまわりから探せます。行脚の計画にも、旅先での寄り道にも。</p>
+              </div>
+              <div>
+                <h3>オープンソースがベース</h3>
+                <p>Geoloniaの「pwamap」をもとに、機種ごとのデータ取得を書き足しています。ソースコードは<a href="https://github.com/asaburodesu">GitHub</a>で公開中です。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="line line--angya" id="angya" aria-labelledby="angya-title">
+        <div class="wrap">
+          <header class="line-head">
+            <h2 class="line-title" id="angya-title">全国行脚</h2>
+            <p class="line-lead">音ゲーには、47都道府県すべてのゲーセンで遊ぶともらえる称号があります。それを目指して全国を回るのが「全国行脚」。これまでにCHUNITHM・オンゲキ・maimai・アイドルマスター ツアーズ・ポラリスコードで全国を回りました。</p>
+          </header>
+
+          <div class="angya-body">
+            <div class="trip">
+              <h3 class="trip-title">CHUNITHM 全国行脚3周目</h3>
+              <p class="trip-lead">新バージョンの稼働とともに行脚の3周目が始まり、10日間で47都道府県を回って称号「燦・天下統一」を手にしました。</p>
+              <dl class="trip-facts">
+                <div>
+                  <dt>期間</dt>
+                  <dd><time datetime="2024-12-12">2024年12月12日</time>〜<time datetime="2024-12-21">21日</time></dd>
+                </div>
+                <div>
+                  <dt>達成まで</dt>
+                  <dd>稼働開始から232時間04分</dd>
+                </div>
+                <div>
+                  <dt>移動</dt>
+                  <dd>新幹線と車がおよそ半々。飛行機、フェリー、カーシェアも</dd>
+                </div>
+                <div>
+                  <dt>かかった費用</dt>
+                  <dd>319,249円（目安）</dd>
+                </div>
+              </dl>
+              <ul class="trip-links">
+                <li>
+                  <a href="https://note.com/asaburodesu/n/n7dd0a2f3f947">
+                    <span class="tl-title">CHUNITHM 全国行脚3周目</span>
+                    <span class="tl-meta">noteの記録、<time datetime="2025-01-27">2025年1月27日</time></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://note.com/asaburodesu/n/n97aee3f6b171">
+                    <span class="tl-title">3周目旅程（速報版）</span>
+                    <span class="tl-meta">行脚中の旅程メモ、<time datetime="2024-12-22">2024年12月22日</time></span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <figure class="angya-map" data-angya>
+              <div class="day-picker" role="group" aria-label="日付で絞り込む">
+                <button type="button" data-day-button="all" aria-pressed="true"><span>全日程</span></button>
+                <button type="button" data-day-button="1" aria-pressed="false"><span>1日目</span><span>12/12</span></button>
+                <button type="button" data-day-button="2" aria-pressed="false"><span>2日目</span><span>12/13</span></button>
+                <button type="button" data-day-button="3" aria-pressed="false"><span>3日目</span><span>12/14</span></button>
+                <button type="button" data-day-button="4" aria-pressed="false"><span>4日目</span><span>12/15</span></button>
+                <button type="button" data-day-button="5" aria-pressed="false"><span>5日目</span><span>12/16</span></button>
+                <button type="button" data-day-button="6" aria-pressed="false"><span>6日目</span><span>12/17</span></button>
+                <button type="button" data-day-button="7" aria-pressed="false"><span>7日目</span><span>12/18</span></button>
+                <button type="button" data-day-button="8" aria-pressed="false"><span>8日目</span><span>12/19</span></button>
+                <button type="button" data-day-button="9" aria-pressed="false"><span>9日目</span><span>12/20</span></button>
+                <button type="button" data-day-button="10" aria-pressed="false"><span>10日目</span><span>12/21</span></button>
+              </div>
+              <div class="tiles-frame">
+                <ol class="tiles" aria-label="回った順番">
+                  <li class="tile" data-day="1" data-time="10:45" data-shop="GiGO渋谷宮益坂" data-pref="東京都" style="grid-area: 8 / 12"><span class="tile-n" aria-hidden="true">1</span><span class="tile-p" aria-hidden="true">東京</span><span class="visually-hidden">東京都、GiGO渋谷宮益坂、12/12 10:45</span></li>
+                  <li class="tile" data-day="1" data-time="20:04" data-shop="シルクハット川崎ダイス" data-pref="神奈川県" style="grid-area: 9 / 12"><span class="tile-n" aria-hidden="true">2</span><span class="tile-p" aria-hidden="true">神奈川</span><span class="visually-hidden">神奈川県、シルクハット川崎ダイス、12/12 20:04</span></li>
+                  <li class="tile" data-day="1" data-time="21:30" data-shop="アミューズメントエース津田沼" data-pref="千葉県" style="grid-area: 8 / 13"><span class="tile-n" aria-hidden="true">3</span><span class="tile-p" aria-hidden="true">千葉</span><span class="visually-hidden">千葉県、アミューズメントエース津田沼、12/12 21:30</span></li>
+                  <li class="tile" data-day="2" data-time="00:56" data-shop="ラウンドワン草加店" data-pref="埼玉県" style="grid-area: 7 / 12"><span class="tile-n" aria-hidden="true">4</span><span class="tile-p" aria-hidden="true">埼玉</span><span class="visually-hidden">埼玉県、ラウンドワン草加店、12/13 00:56</span></li>
+                  <li class="tile" data-day="2" data-time="10:43" data-shop="ラウンドワン青森店" data-pref="青森県" style="grid-area: 2 / 13"><span class="tile-n" aria-hidden="true">5</span><span class="tile-p" aria-hidden="true">青森</span><span class="visually-hidden">青森県、ラウンドワン青森店、12/13 10:43</span></li>
+                  <li class="tile" data-day="2" data-time="14:38" data-shop="ペニーポット秋田" data-pref="秋田県" style="grid-area: 3 / 12"><span class="tile-n" aria-hidden="true">6</span><span class="tile-p" aria-hidden="true">秋田</span><span class="visually-hidden">秋田県、ペニーポット秋田、12/13 14:38</span></li>
+                  <li class="tile" data-day="2" data-time="17:18" data-shop="ラウンドワン盛岡店" data-pref="岩手県" style="grid-area: 3 / 13"><span class="tile-n" aria-hidden="true">7</span><span class="tile-p" aria-hidden="true">岩手</span><span class="visually-hidden">岩手県、ラウンドワン盛岡店、12/13 17:18</span></li>
+                  <li class="tile" data-day="2" data-time="18:48" data-shop="THE 3RD PLANET BiVi仙台店" data-pref="宮城県" style="grid-area: 4 / 13"><span class="tile-n" aria-hidden="true">8</span><span class="tile-p" aria-hidden="true">宮城</span><span class="visually-hidden">宮城県、THE 3RD PLANET BiVi仙台店、12/13 18:48</span></li>
+                  <li class="tile" data-day="2" data-time="20:36" data-shop="GiGO北山形" data-pref="山形県" style="grid-area: 4 / 12"><span class="tile-n" aria-hidden="true">9</span><span class="tile-p" aria-hidden="true">山形</span><span class="visually-hidden">山形県、GiGO北山形、12/13 20:36</span></li>
+                  <li class="tile" data-day="2" data-time="23:15" data-shop="ラウンドワン福島店" data-pref="福島県" style="grid-area: 5 / 13"><span class="tile-n" aria-hidden="true">10</span><span class="tile-p" aria-hidden="true">福島</span><span class="visually-hidden">福島県、ラウンドワン福島店、12/13 23:15</span></li>
+                  <li class="tile" data-day="3" data-time="07:26" data-shop="群馬レジャーランド高崎駅東口店" data-pref="群馬県" style="grid-area: 6 / 12"><span class="tile-n" aria-hidden="true">11</span><span class="tile-p" aria-hidden="true">群馬</span><span class="visually-hidden">群馬県、群馬レジャーランド高崎駅東口店、12/14 07:26</span></li>
+                  <li class="tile" data-day="3" data-time="10:14" data-shop="アピナ長岡店" data-pref="新潟県" style="grid-area: 5 / 12"><span class="tile-n" aria-hidden="true">12</span><span class="tile-p" aria-hidden="true">新潟</span><span class="visually-hidden">新潟県、アピナ長岡店、12/14 10:14</span></li>
+                  <li class="tile" data-day="3" data-time="13:23" data-shop="THE 3RD PLANET 長野大通り店" data-pref="長野県" style="grid-area: 6 / 11"><span class="tile-n" aria-hidden="true">13</span><span class="tile-p" aria-hidden="true">長野</span><span class="visually-hidden">長野県、THE 3RD PLANET 長野大通り店、12/14 13:23</span></li>
+                  <li class="tile" data-day="3" data-time="15:16" data-shop="GiGOマリエとやま" data-pref="富山県" style="grid-area: 5 / 11"><span class="tile-n" aria-hidden="true">14</span><span class="tile-p" aria-hidden="true">富山</span><span class="visually-hidden">富山県、GiGOマリエとやま、12/14 15:16</span></li>
+                  <li class="tile" data-day="3" data-time="16:56" data-shop="バイパスレジャーランド藤江新館" data-pref="石川県" style="grid-area: 5 / 10"><span class="tile-n" aria-hidden="true">15</span><span class="tile-p" aria-hidden="true">石川</span><span class="visually-hidden">石川県、バイパスレジャーランド藤江新館、12/14 16:56</span></li>
+                  <li class="tile" data-day="3" data-time="23:08" data-shop="プレイタウンパル富士吉田店" data-pref="山梨県" style="grid-area: 7 / 11"><span class="tile-n" aria-hidden="true">16</span><span class="tile-p" aria-hidden="true">山梨</span><span class="visually-hidden">山梨県、プレイタウンパル富士吉田店、12/14 23:08</span></li>
+                  <li class="tile" data-day="3" data-time="24:40" data-shop="ラウンドワン富士店" data-pref="静岡県" style="grid-area: 8 / 11"><span class="tile-n" aria-hidden="true">17</span><span class="tile-p" aria-hidden="true">静岡</span><span class="visually-hidden">静岡県、ラウンドワン富士店、12/14 24:40</span></li>
+                  <li class="tile" data-day="4" data-time="08:27" data-shop="イーグルボウル" data-pref="愛知県" style="grid-area: 7 / 10"><span class="tile-n" aria-hidden="true">18</span><span class="tile-p" aria-hidden="true">愛知</span><span class="visually-hidden">愛知県、イーグルボウル、12/15 08:27</span></li>
+                  <li class="tile" data-day="4" data-time="09:59" data-shop="コミ丸アリババ大垣店" data-pref="岐阜県" style="grid-area: 6 / 10"><span class="tile-n" aria-hidden="true">19</span><span class="tile-p" aria-hidden="true">岐阜</span><span class="visually-hidden">岐阜県、コミ丸アリババ大垣店、12/15 09:59</span></li>
+                  <li class="tile" data-day="4" data-time="12:44" data-shop="JOYLAND敦賀店" data-pref="福井県" style="grid-area: 6 / 9"><span class="tile-n" aria-hidden="true">20</span><span class="tile-p" aria-hidden="true">福井</span><span class="visually-hidden">福井県、JOYLAND敦賀店、12/15 12:44</span></li>
+                  <li class="tile" data-day="4" data-time="16:05" data-shop="滋賀レジャーランド大津店" data-pref="滋賀県" style="grid-area: 7 / 9"><span class="tile-n" aria-hidden="true">21</span><span class="tile-p" aria-hidden="true">滋賀</span><span class="visually-hidden">滋賀県、滋賀レジャーランド大津店、12/15 16:05</span></li>
+                  <li class="tile" data-day="4" data-time="16:51" data-shop="ラウンドワン京都伏見店" data-pref="京都府" style="grid-area: 6 / 8"><span class="tile-n" aria-hidden="true">22</span><span class="tile-p" aria-hidden="true">京都</span><span class="visually-hidden">京都府、ラウンドワン京都伏見店、12/15 16:51</span></li>
+                  <li class="tile" data-day="4" data-time="18:12" data-shop="GiGO枚方" data-pref="大阪府" style="grid-area: 7 / 7"><span class="tile-n" aria-hidden="true">23</span><span class="tile-p" aria-hidden="true">大阪</span><span class="visually-hidden">大阪府、GiGO枚方、12/15 18:12</span></li>
+                  <li class="tile" data-day="4" data-time="20:29" data-shop="アミューズメントCUE奈良三条店" data-pref="奈良県" style="grid-area: 7 / 8"><span class="tile-n" aria-hidden="true">24</span><span class="tile-p" aria-hidden="true">奈良</span><span class="visually-hidden">奈良県、アミューズメントCUE奈良三条店、12/15 20:29</span></li>
+                  <li class="tile" data-day="4" data-time="22:01" data-shop="GiGO名張" data-pref="三重県" style="grid-area: 8 / 9"><span class="tile-n" aria-hidden="true">25</span><span class="tile-p" aria-hidden="true">三重</span><span class="visually-hidden">三重県、GiGO名張、12/15 22:01</span></li>
+                  <li class="tile" data-day="6" data-time="09:56" data-shop="イオン千歳 キッズパーク" data-pref="北海道" style="grid-area: 1 / 13"><span class="tile-n" aria-hidden="true">26</span><span class="tile-p" aria-hidden="true">北海道</span><span class="visually-hidden">北海道、イオン千歳 キッズパーク、12/17 09:56</span></li>
+                  <li class="tile" data-day="6" data-time="18:25" data-shop="GiGO龍ケ崎" data-pref="茨城県" style="grid-area: 7 / 13"><span class="tile-n" aria-hidden="true">27</span><span class="tile-p" aria-hidden="true">茨城</span><span class="visually-hidden">茨城県、GiGO龍ケ崎、12/17 18:25</span></li>
+                  <li class="tile" data-day="6" data-time="20:38" data-shop="GiGO小山" data-pref="栃木県" style="grid-area: 6 / 13"><span class="tile-n" aria-hidden="true">28</span><span class="tile-p" aria-hidden="true">栃木</span><span class="visually-hidden">栃木県、GiGO小山、12/17 20:38</span></li>
+                  <li class="tile" data-day="7" data-time="10:17" data-shop="GiGO姫路駅前" data-pref="兵庫県" style="grid-area: 6 / 7"><span class="tile-n" aria-hidden="true">29</span><span class="tile-p" aria-hidden="true">兵庫</span><span class="visually-hidden">兵庫県、GiGO姫路駅前、12/18 10:17</span></li>
+                  <li class="tile" data-day="7" data-time="11:31" data-shop="GiGOイオンモール岡山" data-pref="岡山県" style="grid-area: 7 / 6"><span class="tile-n" aria-hidden="true">30</span><span class="tile-p" aria-hidden="true">岡山</span><span class="visually-hidden">岡山県、GiGOイオンモール岡山、12/18 11:31</span></li>
+                  <li class="tile" data-day="7" data-time="14:02" data-shop="GiGO丸亀" data-pref="香川県" style="grid-area: 8 / 6"><span class="tile-n" aria-hidden="true">31</span><span class="tile-p" aria-hidden="true">香川</span><span class="visually-hidden">香川県、GiGO丸亀、12/18 14:02</span></li>
+                  <li class="tile" data-day="7" data-time="15:32" data-shop="アミューズメントパークMG 伊予三島店" data-pref="愛媛県" style="grid-area: 8 / 5"><span class="tile-n" aria-hidden="true">32</span><span class="tile-p" aria-hidden="true">愛媛</span><span class="visually-hidden">愛媛県、アミューズメントパークMG 伊予三島店、12/18 15:32</span></li>
+                  <li class="tile" data-day="7" data-time="18:17" data-shop="GiGOフジグラン高知" data-pref="高知県" style="grid-area: 9 / 5"><span class="tile-n" aria-hidden="true">33</span><span class="tile-p" aria-hidden="true">高知</span><span class="visually-hidden">高知県、GiGOフジグラン高知、12/18 18:17</span></li>
+                  <li class="tile" data-day="7" data-time="23:16" data-shop="ラウンドワン徳島・万代店" data-pref="徳島県" style="grid-area: 9 / 6"><span class="tile-n" aria-hidden="true">34</span><span class="tile-p" aria-hidden="true">徳島</span><span class="visually-hidden">徳島県、ラウンドワン徳島・万代店、12/18 23:16</span></li>
+                  <li class="tile" data-day="8" data-time="10:36" data-shop="モーリーファンタジー那覇" data-pref="沖縄県" style="grid-area: 10 / 1"><span class="tile-n" aria-hidden="true">35</span><span class="tile-p" aria-hidden="true">沖縄</span><span class="visually-hidden">沖縄県、モーリーファンタジー那覇、12/19 10:36</span></li>
+                  <li class="tile" data-day="8" data-time="15:57" data-shop="namco博多バスターミナル店" data-pref="福岡県" style="grid-area: 7 / 3"><span class="tile-n" aria-hidden="true">36</span><span class="tile-p" aria-hidden="true">福岡</span><span class="visually-hidden">福岡県、namco博多バスターミナル店、12/19 15:57</span></li>
+                  <li class="tile" data-day="8" data-time="17:39" data-shop="GiGO武雄" data-pref="佐賀県" style="grid-area: 7 / 2"><span class="tile-n" aria-hidden="true">37</span><span class="tile-p" aria-hidden="true">佐賀</span><span class="visually-hidden">佐賀県、GiGO武雄、12/19 17:39</span></li>
+                  <li class="tile" data-day="8" data-time="21:11" data-shop="GiGOサンスパおおむら" data-pref="長崎県" style="grid-area: 8 / 2"><span class="tile-n" aria-hidden="true">38</span><span class="tile-p" aria-hidden="true">長崎</span><span class="visually-hidden">長崎県、GiGOサンスパおおむら、12/19 21:11</span></li>
+                  <li class="tile" data-day="8" data-time="23:53" data-shop="ラウンドワン熊本店" data-pref="熊本県" style="grid-area: 8 / 3"><span class="tile-n" aria-hidden="true">39</span><span class="tile-p" aria-hidden="true">熊本</span><span class="visually-hidden">熊本県、ラウンドワン熊本店、12/19 23:53</span></li>
+                  <li class="tile" data-day="9" data-time="11:04" data-shop="楽市楽座イオンタウン姶良店" data-pref="鹿児島県" style="grid-area: 9 / 3"><span class="tile-n" aria-hidden="true">40</span><span class="tile-p" aria-hidden="true">鹿児島</span><span class="visually-hidden">鹿児島県、楽市楽座イオンタウン姶良店、12/20 11:04</span></li>
+                  <li class="tile" data-day="9" data-time="16:35" data-shop="GiGO延岡" data-pref="宮崎県" style="grid-area: 9 / 4"><span class="tile-n" aria-hidden="true">41</span><span class="tile-p" aria-hidden="true">宮崎</span><span class="visually-hidden">宮崎県、GiGO延岡、12/20 16:35</span></li>
+                  <li class="tile" data-day="9" data-time="19:21" data-shop="GiGO高城" data-pref="大分県" style="grid-area: 8 / 4"><span class="tile-n" aria-hidden="true">42</span><span class="tile-p" aria-hidden="true">大分</span><span class="visually-hidden">大分県、GiGO高城、12/20 19:21</span></li>
+                  <li class="tile" data-day="9" data-time="23:42" data-shop="カッタの湯" data-pref="山口県" style="grid-area: 7 / 4"><span class="tile-n" aria-hidden="true">43</span><span class="tile-p" aria-hidden="true">山口</span><span class="visually-hidden">山口県、カッタの湯、12/20 23:42</span></li>
+                  <li class="tile" data-day="10" data-time="10:54" data-shop="ラウンドワン広島" data-pref="広島県" style="grid-area: 7 / 5"><span class="tile-n" aria-hidden="true">44</span><span class="tile-p" aria-hidden="true">広島</span><span class="visually-hidden">広島県、ラウンドワン広島、12/21 10:54</span></li>
+                  <li class="tile" data-day="10" data-time="14:56" data-shop="アミパラがいな店" data-pref="鳥取県" style="grid-area: 6 / 6"><span class="tile-n" aria-hidden="true">45</span><span class="tile-p" aria-hidden="true">鳥取</span><span class="visually-hidden">鳥取県、アミパラがいな店、12/21 14:56</span></li>
+                  <li class="tile" data-day="10" data-time="16:31" data-shop="GiGO松江" data-pref="島根県" style="grid-area: 6 / 5"><span class="tile-n" aria-hidden="true">46</span><span class="tile-p" aria-hidden="true">島根</span><span class="visually-hidden">島根県、GiGO松江、12/21 16:31</span></li>
+                  <li class="tile" data-day="10" data-time="23:04" data-shop="ラウンドワン和歌山" data-pref="和歌山県" style="grid-area: 8 / 8"><span class="tile-n" aria-hidden="true">47</span><span class="tile-p" aria-hidden="true">和歌山</span><span class="visually-hidden">和歌山県、ラウンドワン和歌山、12/21 23:04</span></li>
+                </ol>
+                <div class="day-detail" data-day-detail aria-live="polite">
+                  <p class="dd-head">10日間で47都道府県</p>
+                  <p class="dd-text">数字は回った順番です。1番目は東京のGiGO渋谷宮益坂、47番目は和歌山のラウンドワン和歌山。日付を選ぶと、その日に寄った店と時刻が出ます。</p>
+                </div>
+                <p class="tile-tip" data-tip hidden></p>
+              </div>
+              <figcaption>noteの記録にある到着時刻をもとにしています。12月16日は私用のため行脚はお休みでした。</figcaption>
+            </figure>
+
+            <figure class="angya-photo">
+              <img src="assets/angya-hyugashi.jpg" width="1600" height="1000" alt="日向千夏のカードを手に、日向市駅の駅舎の前で撮った写真" loading="lazy" decoding="async">
+              <figcaption><time datetime="2024-12-20">2024年12月20日</time>、日向市駅。日向千夏のカードと一緒に。</figcaption>
+            </figure>
+
+            <p class="angya-next"><span class="transfer-mark" aria-hidden="true"><i></i><i></i></span>9日目の午後は、鹿児島から延岡へ向かう途中で日向市駅前に寄り道しました。オンゲキの日向千夏と同じ「日向」の街です。この駅には、のちに<a href="#prime-ad">Prime!の応援広告</a>を出すことになります。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="line line--prime" id="prime" aria-labelledby="prime-title">
+        <div class="wrap">
+          <header class="line-head">
+            <h2 class="line-title" id="prime-title">同人サークル Prime!</h2>
+            <p class="line-lead"><a href="https://x.com/prime_soleil">prime soleil</a>と2人で活動しているサークルです。あさぶろは取材と執筆、頒布で使うシステムづくりを担当しています。</p>
+          </header>
+
+          <div class="prime-body">
+            <article class="work work--book" aria-labelledby="book-title">
+              <div class="shelf" aria-hidden="true">
+                <span class="spine"><b>オンゲキ（嘘）聖地巡礼</b><i>vol.1</i></span>
+                <span class="spine"><b>オンゲキ（嘘）聖地巡礼</b><i>vol.2</i></span>
+                <span class="spine spine--new"><b>オンゲキ（嘘）聖地巡礼</b><i>vol.3</i></span>
+                <svg class="bookend" viewBox="0 0 36 100" preserveAspectRatio="none"><polyline points="35,100 10,1 1,1 1,100"/></svg>
+              </div>
+              <div class="work-text">
+                <h3 class="work-title" id="book-title">『オンゲキ（嘘）聖地巡礼』</h3>
+                <p>オンゲキのキャラクターや名前にちなんだ場所を、実際に訪ねて書いている紀行本のシリーズです。行脚と同じく、現地に行くところから始まります。</p>
+                <p class="work-meta">最新刊はvol.3。<time datetime="2026-08">2026年8月</time>のコミックマーケット108（C108）で頒布しました。</p>
+              </div>
+            </article>
+
+            <article class="work work--ad" id="prime-ad" aria-labelledby="ad-title">
+              <div class="sign" aria-hidden="true">
+                <span class="sign-kanji">日向市</span>
+                <span class="sign-kana">ひゅうがし</span>
+                <span class="sign-band"></span>
+                <span class="sign-romaji">Hyūgashi</span>
+              </div>
+              <div class="work-text">
+                <h3 class="work-title" id="ad-title">日向千夏の応援広告<span class="work-title-sub">「Pure Marble -未来彩る君へ-」</span></h3>
+                <p>prime soleilと企画した、オンゲキの日向千夏の応援広告です。<time datetime="2026-08">2026年8月</time>、JR九州の日向市駅にB0サイズのポスターを掲出しました。</p>
+                <p class="work-meta">日向市駅は、2024年12月の<a href="#angya">全国行脚</a>の途中にも寄り道した駅です。</p>
+              </div>
+            </article>
+
+            <article class="work work--pos" aria-labelledby="pos-title">
+              <div class="work-text">
+                <h3 class="work-title" id="pos-title">頒布用POSレジ</h3>
+                <p>イベントでの会計と在庫管理のために自作したPOSレジです。キャッシュドロワーと連動していて、実際の頒布で使いながら手を入れています。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="line line--otoge" id="otoge" aria-labelledby="otoge-title">
+        <div class="wrap">
+          <header class="line-head">
+            <h2 class="line-title" id="otoge-title">音ゲー</h2>
+            <p class="line-lead">CHUNITHM・オンゲキ・maimaiを中心に遊んでいて、最近はツアマス（アイドルマスター ツアーズ）もやっています。CHUNITHMではチーム「行脚が終わると行脚が始まる」に所属しています。</p>
+          </header>
+
+          <div class="otoge-body">
+            <dl class="ratings">
+              <div class="rating">
+                <dt>CHUNITHM</dt>
+                <dd class="rating-value">16.75</dd>
+                <dd class="rating-note">銀ポゼ Ⅴ</dd>
+              </div>
+              <div class="rating">
                 <dt>オンゲキ</dt>
-                <dd><strong>20.400</strong><span>奏星</span></dd>
+                <dd class="rating-value">20.400</dd>
+                <dd class="rating-note">奏星</dd>
               </div>
             </dl>
-            <div class="event-records">
-              <h4>オンゲキ ランイベ</h4>
-              <dl class="record-list">
+
+            <div class="conquests">
+              <h3 class="otoge-subtitle">全国制覇した機種</h3>
+              <dl class="conquest-list">
+                <div><dt>CHUNITHM</dt><dd>燦・天下統一（3周目）</dd></div>
+                <div><dt>オンゲキ</dt><dd>全国制覇</dd></div>
+                <div><dt>maimai</dt><dd>全国制覇でらっくす</dd></div>
+                <div><dt>アイドルマスター ツアーズ</dt><dd>47都道府県</dd></div>
+                <div><dt>ポラリスコード</dt><dd>46都道府県（島根県は設置なし）</dd></div>
+              </dl>
+            </div>
+
+            <div class="events">
+              <h3 class="otoge-subtitle">オンゲキのランキングイベント</h3>
+              <dl class="conquest-list">
                 <div><dt>マチポケオンゲキーズ王決定戦</dt><dd>72位</dd></div>
                 <div><dt>ユメステ第二弾</dt><dd>46位</dd></div>
               </dl>
             </div>
-          </section>
-
-          <section class="topic" aria-labelledby="notes-title">
-            <h3 id="notes-title">全国行脚</h3>
-            <p>SEGA 3機種に加えて、アイドルマスターツアーズとポラリスコードでも全国制覇しています。</p>
-            <dl class="conquests">
-              <div><dt>CHUNITHM</dt><dd>燦・天下統一</dd></div>
-              <div><dt>オンゲキ</dt><dd>全国制覇</dd></div>
-              <div><dt>maimai</dt><dd>全国制覇でらっくす</dd></div>
-            </dl>
-            <article class="travel-story">
-              <figure>
-                <a href="https://note.com/asaburodesu/n/n7dd0a2f3f947" aria-label="CHUNITHM 全国行脚3周目をnoteで読む">
-                  <img src="assets/journey-train.jpg" width="1200" height="900" alt="新青森へ向かう途中の福島駅の新幹線ホーム" loading="lazy" decoding="async">
-                </a>
-                <figcaption><time datetime="2024-12-13">2024.12.13</time>　福島駅 / 新青森へ</figcaption>
-              </figure>
-              <div class="travel-story__body">
-                <p class="article-date"><time datetime="2025-01-27">2025.01.27</time> 公開</p>
-                <h4><a href="https://note.com/asaburodesu/n/n7dd0a2f3f947">CHUNITHM 全国行脚3周目</a></h4>
-                <p>2024年12月12日〜21日の10日間で47都道府県を回り、「燦・天下統一」を達成しました。移動ルートや訪問したゲーセンをnoteにまとめています。</p>
-                <a class="text-link" href="https://note.com/asaburodesu/n/n7dd0a2f3f947">noteで読む <span aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            <a class="archive-link" href="https://note.com/asaburodesu/n/n97aee3f6b171">
-              <time datetime="2024-12-22">2024.12.22</time>
-              <span>3周目旅程（速報版）</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </section>
-        </div>
-      </section>
-
-      <section class="chapter" aria-labelledby="maps-title">
-        <header class="chapter-heading">
-          <h2 id="maps-title">店舗マップ</h2>
-        </header>
-        <div class="chapter-body">
-          <p class="section-lead">行脚で寄るお店を探すために、設置店舗マップを作っています。6機種の音ゲーとGiGOの店舗を、都道府県や現在地から探せます。</p>
-          <ul class="map-list" aria-label="設置店舗マップへのリンク">
-            <li><a href="https://asaburodesu.github.io/chu_map/"><span>CHUNITHM</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://asaburodesu.github.io/geki_map/"><span>オンゲキ</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://asaburodesu.github.io/mai_map/"><span>maimai</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://asaburodesu.github.io/imas_map/"><span>アイドルマスターツアーズ</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://asaburodesu.github.io/plrs_map/"><span>ポラリスコード</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://asaburodesu.github.io/taiko_map/"><span>太鼓の達人</span><span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://asaburodesu.github.io/gigo_map/"><span>GiGO<span class="link-detail">店舗マップ</span></span><span aria-hidden="true">↗</span></a></li>
-          </ul>
-          <div class="section-end">
-            <p>店舗データは定期的に更新しています。</p>
-            <a class="text-link" href="https://github.com/asaburodesu">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" aria-labelledby="circle-title">
-        <header class="chapter-heading">
-          <h2 id="circle-title">サークル活動</h2>
-        </header>
-        <div class="chapter-body">
-          <p class="section-lead">同人サークル「Prime!」で、prime soleilと2人で活動しています。取材したことを本にまとめるほか、頒布に使うシステムの制作や応援企画にも取り組んでいます。</p>
-          <div class="work-list">
-            <article>
-              <h3>オンゲキ（嘘）聖地巡礼</h3>
-              <p>オンゲキのキャラクターや名前にちなんだ場所を訪ねる紀行本です。取材・執筆を担当し、コミケなどでシリーズを頒布しています。</p>
-            </article>
-            <article>
-              <h3>頒布用POSレジ</h3>
-              <p>サークルの会計・在庫管理に使うPOSレジを自作しています。イベントでの頒布に使いながら、開発・運用しています。</p>
-            </article>
-            <article>
-              <h3>日向千夏の応援広告</h3>
-              <p>prime soleilと「Pure Marble -未来彩る君へ-」を企画し、2026年8月に日向市駅で掲出しました。</p>
-            </article>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer wrap">
-      <a class="brand" href="#profile-title">asaburodesu<span aria-hidden="true">.</span></a>
-      <nav class="social-links" aria-label="SNS・プロフィール（フッター）">
-        <a href="https://x.com/asaburodesu">X</a>
-        <a href="https://note.com/asaburodesu">note</a>
-        <a href="https://github.com/asaburodesu">GitHub</a>
-      </nav>
+    <footer class="site-footer">
+      <div class="footer-band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="wrap footer-inner">
+        <p class="motto">行脚が終わると、<br>行脚が始まる。</p>
+        <div class="footer-links">
+          <nav class="social" aria-label="外部のプロフィール（フッター）">
+            <a href="https://x.com/asaburodesu">X</a>
+            <a href="https://note.com/asaburodesu">note</a>
+            <a href="https://github.com/asaburodesu">GitHub</a>
+          </nav>
+          <a class="to-top" href="#top">ページの先頭へ</a>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
