@@ -68,7 +68,7 @@
             <li class="stop" style="--c: var(--line-prime)">
               <a href="#prime">
                 <span class="stop-name">Prime!</span>
-                <span class="stop-desc">紀行本の執筆、頒布用POSレジ、駅の応援広告</span>
+                <span class="stop-desc">紀行本の執筆、即売会サイト、POSレジ、駅の応援広告</span>
               </a>
             </li>
             <li class="stop" style="--c: var(--line-otoge)">
@@ -85,7 +85,7 @@
         <div class="wrap">
           <header class="line-head">
             <h2 class="line-title" id="maps-title">設置店舗マップ</h2>
-            <p class="line-lead"><a href="#angya">行脚</a>の行き先を探すために作った店舗検索マップです。音ゲー6機種とGiGOの店舗を、都道府県別の一覧や現在地周辺から探せます。</p>
+            <p class="line-lead"><a href="#angya">行脚</a>の行き先を探すために作った店舗検索マップです。音ゲー6機種とGiGOの店舗を、都道府県フィルターでの絞り込みや現在地周辺から探せます。</p>
           </header>
 
           <div class="maps-body">
@@ -141,7 +141,8 @@
                   </a>
                 </li>
               </ol>
-              <p class="map-meta">Geoloniaの「pwamap」をベースに、各メーカー公式の店舗検索からGitHub Actionsで毎朝データを更新しています。ソースコードは<a href="https://github.com/asaburodesu">GitHub</a>で公開しています。</p>
+              <p class="map-meta">Geoloniaの「pwamap」をベースにしたPWAで、各メーカー公式の店舗検索からGitHub Actionsで毎朝データを自動更新しています。ソースコードは<a href="https://github.com/asaburodesu">GitHub</a>で公開しています。</p>
+              <p class="map-meta">静的サイトとして配信しているため、公式の店舗検索が落ちている間も利用でき、「chunithm 店舗」の検索結果で1位に表示されたこともあります。CHUNITHM・オンゲキ・maimaiをまとめた統合マップも試作中です。</p>
             </div>
 
             <figure class="phones">
@@ -171,7 +172,7 @@
                 </div>
                 <div>
                   <dt>達成まで</dt>
-                  <dd>稼働開始から232時間04分</dd>
+                  <dd>稼働開始から232時間04分（おそらく最速）</dd>
                 </div>
                 <div>
                   <dt>移動手段</dt>
@@ -183,6 +184,12 @@
                   <a href="https://note.com/asaburodesu/n/n7dd0a2f3f947">
                     <span class="tl-title">CHUNITHM 全国行脚3周目</span>
                     <span class="tl-meta">noteの記録（<time datetime="2025-01-27">2025年1月27日</time>公開）</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://x.com/asaburodesu/status/1870472758775447651">
+                    <span class="tl-title">「燦・天下統一」達成ポスト</span>
+                    <span class="tl-meta">Xの固定ポスト（<time datetime="2024-12-21">2024年12月21日</time>）</span>
                   </a>
                 </li>
               </ul>
@@ -266,7 +273,15 @@
               <figcaption><time datetime="2024-12-20">2024年12月20日</time>、日向市駅。日向千夏のカードと一緒に。</figcaption>
             </figure>
 
-            <p class="angya-next"><span class="transfer-mark" aria-hidden="true"><i></i><i></i></span>9日目の午後、鹿児島から延岡へ向かう途中で日向市駅に立ち寄りました。その後、<a href="#prime-ad">Prime!の応援広告</a>もこの駅に掲出しています。</p>
+            <div class="angya-aside">
+              <div class="angya-extra">
+                <h3 class="angya-extra-title">音ゲー以外の行脚</h3>
+                <p>スターバックスの都道府県スタンプを集める「<a href="https://x.com/search?q=%23%E3%81%82%E3%81%95%E3%81%B6%E3%82%8D%E3%82%B9%E3%82%BF%E3%83%90%E8%A1%8C%E8%84%9A&amp;src=typed_query&amp;f=live">#あさぶろスタバ行脚</a>」も進行中です。</p>
+                <p class="angya-extra-stat"><strong>17</strong> / 47 都道府県<span>（<time datetime="2026-09">2026年9月</time>時点）</span></p>
+              </div>
+
+              <p class="angya-next"><span class="transfer-mark" aria-hidden="true"><i></i><i></i></span>9日目の午後、鹿児島から延岡へ向かう途中で日向市駅に立ち寄りました。その後、<a href="#prime-ad">Prime!の応援広告</a>もこの駅に掲出しています。</p>
+            </div>
           </div>
         </div>
       </section>
@@ -275,7 +290,7 @@
         <div class="wrap">
           <header class="line-head">
             <h2 class="line-title" id="prime-title">同人サークル Prime!</h2>
-            <p class="line-lead"><a href="https://x.com/prime_soleil">prime soleil</a>と2人で活動しているサークルです。取材と執筆、頒布用システムの開発を担当しています。</p>
+            <p class="line-lead"><a href="https://x.com/prime_soleil">prime soleil</a>と2人で活動しているサークルです。本の取材・執筆や、頒布用システム・Webサイトの開発を担当しています。</p>
           </header>
 
           <div class="prime-body">
@@ -288,8 +303,9 @@
               </div>
               <div class="work-text">
                 <h3 class="work-title" id="book-title">『オンゲキ（嘘）聖地巡礼』</h3>
-                <p>オンゲキのキャラクターの名前などにちなんだ場所を、実際に訪ねてまとめている紀行本シリーズです。</p>
-                <p class="work-meta">最新刊はvol.3（<time datetime="2026-08">2026年8月</time>・コミックマーケット108にて頒布）。</p>
+                <p>オンゲキのキャラクターの名前などにちなんだ場所を、実際に訪ねてまとめている紀行本シリーズです。既刊はvol.1〜vol.3で、C108で完売したvol.1はC109で第3刷を発行します。</p>
+                <p>このほか、C108頒布の日向千夏合同誌『MY STARLIGHT』にも参加しています。コミックマーケット109（<time datetime="2026-12-29">2026年12月29日</time>・1日目 東3 ム-53ab）では、新刊や自作のおまけカードも頒布予定です。</p>
+                <p class="work-meta">既刊は<a href="https://www.melonbooks.co.jp/circle/index.php?circle_id=135482">メロンブックス</a>にて委託頒布しています。</p>
               </div>
             </article>
 
@@ -302,14 +318,23 @@
               </div>
               <div class="work-text">
                 <h3 class="work-title" id="ad-title">日向千夏の応援広告<span class="work-title-sub">「Pure Marble -未来彩る君へ-」</span></h3>
-                <p>オンゲキの日向千夏の応援広告を企画し、<time datetime="2026-08">2026年8月</time>にJR九州の日向市駅へB0サイズのポスターを掲出しました。</p>
+                <p><a href="https://x.com/ongeki_cheerpj">オンゲキ応援企画委員会</a>として企画し、<time datetime="2026-08-17">2026年8月17日</time>〜<time datetime="2026-08-23">23日</time>にJR九州の日向市駅へB0サイズのポスターを掲出しました。</p>
+                <p class="work-meta">掲出期間中に現地へ足を運んだ記録は<a href="https://x.com/asaburodesu/status/2091098547488002438">Xのポスト</a>に残しています。</p>
+              </div>
+            </article>
+
+            <article class="work work--event" aria-labelledby="event-title">
+              <div class="work-text">
+                <h3 class="work-title" id="event-title">オンゲキオンリー即売会「ゲキだけ！」</h3>
+                <p><time datetime="2027-04-18">2027年4月18日</time>に川崎市産業振興会館で開催予定の同人誌即売会です。公式サイトの制作を担当しており、静的サイトとして軽量・高速に動く構成で作っています。</p>
+                <p class="work-meta"><a href="https://ongeki-only.com/">公式サイト（ongeki-only.com）↗</a></p>
               </div>
             </article>
 
             <article class="work work--pos" aria-labelledby="pos-title">
               <div class="work-text">
                 <h3 class="work-title" id="pos-title">頒布用POSレジ</h3>
-                <p>イベントでの会計と在庫管理のために自作したPOSレジです。キャッシュドロワーと連動しており、実際の頒布で使いながら改良を続けています。</p>
+                <p>イベントでの会計と在庫管理のために自作した、キャッシュドロワー連動のPOSレジです。C108で初めて実戦投入し、C109をはじめ実際の頒布で使いながら改良を続けています。</p>
               </div>
             </article>
           </div>
@@ -340,11 +365,11 @@
             <div class="conquests">
               <h3 class="otoge-subtitle">全国制覇した機種</h3>
               <dl class="conquest-list">
-                <div><dt>CHUNITHM</dt><dd>燦・天下統一（3周目）</dd></div>
+                <div><dt>CHUNITHM</dt><dd>燦・天下統一（3周目・2024年12月）</dd></div>
                 <div><dt>オンゲキ</dt><dd>全国制覇</dd></div>
                 <div><dt>maimai</dt><dd>全国制覇でらっくす</dd></div>
-                <div><dt>アイドルマスター ツアーズ</dt><dd>47都道府県</dd></div>
-                <div><dt>ポラリスコード</dt><dd>46都道府県（島根県は設置なし）</dd></div>
+                <div><dt>アイドルマスター ツアーズ</dt><dd>全国ツアー（2026年8月）</dd></div>
+                <div><dt>ポラリスコード</dt><dd>46都道府県（島根県は設置なし・2026年9月）</dd></div>
               </dl>
             </div>
 

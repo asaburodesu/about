@@ -61,6 +61,7 @@ h1, h2, h3,
 .trip-lead,
 .dd-text,
 .work-text p,
+.angya-extra p,
 .angya-next,
 .map-meta,
 figcaption { word-break: auto-phrase; }
@@ -421,6 +422,8 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: .9375rem;
 }
 
+.map-meta + .map-meta { margin-top: .875rem; }
+
 .map-meta a { color: var(--on-color); }
 
 .phones {
@@ -715,10 +718,51 @@ a:hover { text-decoration-thickness: 2px; }
   object-fit: cover;
 }
 
+.angya-aside {
+  grid-column: 9 / -1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.angya-extra {
+  padding-top: 1.25rem;
+  border-top: 3px solid var(--line-angya);
+}
+
+.angya-extra-title {
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.angya-extra p {
+  margin-top: .5rem;
+  color: var(--ink-2);
+  font-size: .9375rem;
+  line-height: 1.85;
+}
+
+.angya-extra .angya-extra-stat {
+  margin-top: .75rem;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.angya-extra-stat strong {
+  color: var(--line-angya-text);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.angya-extra-stat span {
+  margin-left: .25em;
+  color: var(--ink-2);
+  font-size: .8125rem;
+}
+
 .angya-next {
   position: relative;
-  grid-column: 9 / -1;
-  align-self: end;
   padding-top: 1.75rem;
   border-top: 3px solid var(--line-prime);
   font-size: 1.0625rem;
@@ -857,17 +901,28 @@ a:hover { text-decoration-thickness: 2px; }
 .work--book .work-text { grid-column: 7 / -1; }
 
 .work--ad {
-  grid-column: 1 / span 7;
-  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--col-gap);
   align-items: start;
 }
 
+.work--ad .sign {
+  grid-column: 1 / span 5;
+  width: min(100%, 17rem);
+}
+
+.work--ad .work-text { grid-column: 7 / -1; }
+
+.work--event,
 .work--pos {
-  grid-column: 9 / -1;
   padding-top: 1.5rem;
   border-top: 3px solid var(--on-color);
 }
+
+.work--event { grid-column: 1 / span 5; }
+
+.work--pos { grid-column: 7 / -1; }
 
 /* 日向市の駅名標 */
 .sign {
@@ -1025,8 +1080,8 @@ a:hover { text-decoration-thickness: 2px; }
 
   .trip { grid-column: 1 / -1; }
   .angya-map { grid-column: 1 / -1; }
-  .angya-photo { grid-column: 1 / span 8; }
-  .angya-next { grid-column: 9 / -1; }
+  .angya-photo { grid-column: 1 / span 7; }
+  .angya-aside { grid-column: 8 / -1; }
 
   .trip {
     display: grid;
@@ -1042,8 +1097,16 @@ a:hover { text-decoration-thickness: 2px; }
   }
   .trip-links { grid-column: 1; }
 
-  .work--ad { grid-column: 1 / -1; }
-  .work--pos { grid-column: 1 / span 8; }
+  .work--ad {
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  }
+  .work--ad .sign,
+  .work--ad .work-text {
+    grid-column: auto;
+    width: auto;
+  }
+  .work--event { grid-column: 1 / span 6; }
+  .work--pos { grid-column: 7 / -1; }
 
   .conquests { grid-column: 1 / span 7; }
   .events { grid-column: 8 / -1; }
@@ -1115,7 +1178,7 @@ a:hover { text-decoration-thickness: 2px; }
   }
 
   .angya-photo,
-  .angya-next { grid-column: 1 / -1; }
+  .angya-aside { grid-column: 1 / -1; }
 
   .work--book { grid-template-columns: 1fr; row-gap: 2rem; }
   .shelf {
@@ -1126,7 +1189,11 @@ a:hover { text-decoration-thickness: 2px; }
   .work--book .work-text { grid-column: 1; }
 
   .work--ad { grid-template-columns: 1fr; }
-  .sign { max-width: 15rem; }
+  .work--ad .sign {
+    width: 100%;
+    max-width: 15rem;
+  }
+  .work--event,
   .work--pos { grid-column: 1 / -1; }
 
   .ratings {
