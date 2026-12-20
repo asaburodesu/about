@@ -31,7 +31,7 @@
     detail.replaceChildren(head);
 
     if (visits.length === 0) {
-      detail.append(el("p", "dd-text", "この日は私用のため、行脚はお休み。3日間の車移動の疲れを取る休養日になりました。"));
+      detail.append(el("p", "dd-text", "この日は私用のため、行脚はお休みでした。"));
       return;
     }
 

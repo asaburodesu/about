@@ -62,8 +62,7 @@ h1, h2, h3,
 .dd-text,
 .work-text p,
 .angya-next,
-.map-notes p,
-.motto,
+.map-meta,
 figcaption { word-break: auto-phrase; }
 
 img { display: block; max-width: 100%; height: auto; }
@@ -371,21 +370,12 @@ a:hover { text-decoration-thickness: 2px; }
   align-self: start;
 }
 
-.map-index-caption {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-bottom: .75rem;
-  color: var(--on-color-2);
-  font-size: .8125rem;
-}
-
 .map-list li a {
   display: grid;
-  grid-template-columns: minmax(8.5em, 12.5em) minmax(0, 1fr) 5em;
+  grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: center;
   column-gap: 1.25rem;
-  min-height: 4.5rem;
+  min-height: 4.25rem;
   padding-block: .75rem;
   border-top: 1px solid var(--on-color-rule);
   text-decoration: none;
@@ -406,36 +396,32 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 .mi-since {
-  display: block;
   color: var(--on-color-2);
-  font-size: .8125rem;
-  font-weight: 400;
-}
-
-.mi-bar {
-  display: block;
-  height: .625rem;
-}
-
-.mi-bar i {
-  display: block;
-  width: calc(var(--v) * 100%);
-  min-width: 4px;
-  height: 100%;
-  border-radius: 0 4px 4px 0;
-  background: var(--on-color);
-  transform-origin: left center;
-}
-
-.map-list a:hover .mi-bar i { background: var(--line-otoge); }
-
-.mi-count {
+  font-size: .875rem;
   white-space: nowrap;
-  font-size: 1.25rem;
-  font-weight: 700;
   font-variant-numeric: tabular-nums;
-  text-align: right;
 }
+
+.mi-arrow {
+  color: var(--on-color-2);
+  font-size: 1.125rem;
+  line-height: 1;
+  transition: transform .2s ease, color .2s ease;
+}
+
+.map-list a:hover .mi-arrow {
+  color: var(--on-color);
+  transform: translate(2px, -2px);
+}
+
+.map-meta {
+  max-width: 34em;
+  margin-top: 1.75rem;
+  color: var(--on-color-2);
+  font-size: .9375rem;
+}
+
+.map-meta a { color: var(--on-color); }
 
 .phones {
   grid-column: 8 / -1;
@@ -467,32 +453,6 @@ a:hover { text-decoration-thickness: 2px; }
   margin-top: 1.25rem;
   color: var(--on-color-2);
 }
-
-.map-notes {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem var(--col-gap);
-}
-
-.map-notes > div {
-  padding-top: 1.25rem;
-  border-top: 3px solid var(--on-color);
-}
-
-.map-notes h3 {
-  font-size: 1.1875rem;
-  line-height: 1.5;
-}
-
-.map-notes p {
-  max-width: 24em;
-  margin-top: .625rem;
-  color: var(--on-color-2);
-  font-size: .9375rem;
-}
-
-.map-notes a { color: var(--on-color); }
 
 .line--map :focus-visible,
 .line--prime :focus-visible { outline-color: var(--on-color); }
@@ -1031,17 +991,10 @@ a:hover { text-decoration-thickness: 2px; }
 .footer-inner {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  gap: 2.5rem 2rem;
-  padding-block: clamp(3.5rem, 7vw, 5.5rem) 2.5rem;
-}
-
-.motto {
-  font-size: clamp(1.75rem, 4.5vw, 3.25rem);
-  font-weight: 700;
-  line-height: 1.35;
-  letter-spacing: .04em;
+  gap: 1.5rem 2rem;
+  padding-block: 2.5rem;
 }
 
 .footer-links {
@@ -1133,25 +1086,17 @@ a:hover { text-decoration-thickness: 2px; }
 
   .line-lead { grid-column: 1 / -1; }
 
-  .map-index-caption {
-    flex-direction: column;
-    gap: 0;
-  }
-  .map-index-caption span:first-child { display: none; }
-
   .map-list li a {
-    grid-template-columns: minmax(0, 1fr) 4em;
-    row-gap: .5rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: .125rem;
     min-height: 0;
     padding-block: .875rem;
   }
   .mi-name { grid-column: 1; grid-row: 1; }
-  .mi-count { grid-column: 2; grid-row: 1; align-self: start; }
-  .mi-bar { grid-column: 1 / -1; grid-row: 2; }
+  .mi-since { grid-column: 1; grid-row: 2; font-size: .8125rem; }
+  .mi-arrow { grid-column: 2; grid-row: 1 / span 2; }
 
   .phones { grid-column: 1 / -1; }
-
-  .map-notes { grid-template-columns: 1fr; }
 
   .trip { display: block; }
   .trip-facts { margin-top: 2rem; }
@@ -1213,6 +1158,5 @@ a:hover { text-decoration-thickness: 2px; }
 @media (forced-colors: active) {
   .stop::before,
   .footer-band i,
-  .sign-band,
-  .mi-bar i { forced-color-adjust: none; }
+  .sign-band { forced-color-adjust: none; }
 }
